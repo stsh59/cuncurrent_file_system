@@ -1,0 +1,36 @@
+{
+  "project": "Concurrent File Sharing and Messaging System",
+  "description": "A multithreaded client-server application for file sharing and messaging",
+  "features": [
+    "Concurrent server using threads",
+    "File upload and download",
+    "Real-time messaging",
+    "Private and broadcast messages",
+    "CLI and GUI clients",
+    "Thread-safe operations"
+  ],
+  "technologies": {
+    "language": "Python 3",
+    "networking": "socket",
+    "concurrency": "threading",
+    "gui": "tkinter",
+    "protocol": "JSON over TCP"
+  },
+  "test_data": {
+    "users": ["Alice", "Bob", "Charlie", "Diana"],
+    "sample_files": [
+      "test_document.txt",
+      "sample_code.py",
+      "sample_data.json"
+    ],
+    "commands": {
+      "upload": "upload <filename>",
+      "download": "download <filename>",
+      "list": "list",
+      "message": "msg <username> <text>",
+      "broadcast": "broadcast <text>"
+    }
+  },
+  "status": "Test file successfully transferred!"
+}
+

@@ -1,0 +1,20 @@
+File Sharing System Test Document
+==================================
+
+This is a sample text file for testing the file upload and download functionality 
+of the Concurrent File Sharing and Messaging System.
+
+Features demonstrated:
+- Text file upload
+- File transfer with progress tracking
+- Multi-user file sharing
+- Real-time notifications
+
+You can use this file to test:
+1. Upload from CLI client
+2. Download from GUI client
+3. List files on server
+4. Multiple users downloading the same file
+
+Test completed successfully if you can see this message after downloading!
+
